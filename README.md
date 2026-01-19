@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hey, I'm Abinesh K  <br><br>Full Stack developer | DevOps enthusiast | Cloud learner  <br><br>I build scalable backend systems and deploy them using modern DevOps practices. Passionate about automation, clean APIs, and cloud-native development.<br><br>🛠 Tech Stack  <br>- Python, FastAPI, Django  <br>- Node.js  <br>- React.js  <br>- AWS, Docker  <br>- MySQL, MongoDB  <br><br>📚 Always learning: System design, cloud architecture & distributed systems  <br><br>
+👋 Hey, I'm Abinesh K  <br><br>Full Stack developer | DevOps enthusiast | Cloud learner  <br><br>I build scalable backend systems and deploy them using modern DevOps practices.📚 Always learning: System design, cloud architecture & distributed systems  <br><br>
 
 
 ## 🌐 Socials:
